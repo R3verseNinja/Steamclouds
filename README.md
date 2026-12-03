@@ -1,10 +1,10 @@
 # Steam Clouds Ultimate
 
-[![Latest Release](https://img.shields.io/github/v/release/R3verseNinja/Steam-Manifest-Gen?label=Release&logo=github)](https://github.com/R3verseNinja/Steam-Manifest-Gen/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/R3verseNinja/Steam-Manifest-Gen/total?label=Downloads)](https://github.com/R3verseNinja/Steam-Manifest-Gen/releases)
+[![Latest Release](https://img.shields.io/github/v/release/R3verseNinja/Steamclouds?label=Release&logo=github)](https://github.com/R3verseNinja/Steamclouds/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/R3verseNinja/Steamclouds/total?label=Downloads)](https://github.com/R3verseNinja/Steamclouds/releases)
 ![Platform](https://img.shields.io/badge/Platform-Windows-blue)
 
-[![Website](https://img.shields.io/badge/Website-steamclouds.online-0aa2ff?logo=google-chrome)](https://steamclouds.online)
+[![Website](https://img.shields.io/badge/Website-steamclouds.online-0aa2ff?logo=google-chrome)](https://steamclouds.site)
 [![YouTube](https://img.shields.io/badge/YouTube-@smart__mods-FF0000?logo=youtube)](https://youtube.com/@smart_mods)
 [![Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord)](https://discord.gg/Qsp6Sbq6wy)
 
@@ -37,7 +37,7 @@ Built for gamers who demand everything, this utility unlocks full Steam access, 
 ## 🚀 Getting Started
 
 ### Download
-👉 **[Get the latest release](https://github.com/R3verseNinja/Steam-Manifest-Gen/releases/latest)**
+👉 **[Get the latest release](https://github.com/R3verseNinja/Steamclouds/releases/latest)**
 
 ### Requirements
 - **Windows 10/11**
@@ -58,43 +58,6 @@ Built for gamers who demand everything, this utility unlocks full Steam access, 
 
 ---
 
-## ⚙️ Settings (GitHub Token)
-
-Unauthenticated GitHub API calls hit rate limits quickly.  
-Open **Settings** → add a **GitHub Personal Access Token** (classic, no scopes for public repos).  
-Remove any time. Status shows **SET / NOT SET**.
-
----
-
-## 🛠️ Create a Classic Personal Access Token (Legacy)
-
-1. **Sign in** to GitHub → click your avatar → **Settings** → **Developer settings** → **Personal access tokens** → **Tokens (classic)**  
-2. Click **Generate new token (classic)**  
-3. **Note & expiration:** name it clearly (e.g., `SteamManifestGen`) and choose **No expiration** *(only if necessary; rotate regularly)*  
-4. **Scopes:**  
-   - For **public-repo read-only** access, **leave scopes unchecked** or select the bare minimum  
-   - Only add broad scopes like **`repo`** if you need **private-repo** access *(⚠️ grants wide permissions—avoid unless required)*  
-5. Click **Generate token**, then **copy it immediately** and store it securely (e.g., in a password manager)  
-6. Use it in your app’s settings and **rotate/revoke** when needed  
-
----
-
-### 🛡️ Quick Security Tips
-
-- Treat tokens **like passwords**—**never** share or commit them to Git  
-- Prefer **fine-grained tokens** with narrow repo access and **No access** permissions unless needed  
-- Use **short expirations** and **rotate regularly**  
-- If a token leaks, **revoke it immediately** via **Developer settings**
-
----
-
-### ⚙️ How to Use It in Steam Clouds Ultimate
-
-1. Open your app → go to **Settings** → paste the token into **GitHub Token**  
-2. **Save.** Your app can now make authenticated requests to GitHub’s API—reducing 403 rate-limit errors and improving reliability  
-
----
-
 ## 🔎 Detection Details
 
 - **3rd-party launchers**: EA App, Ubisoft Connect, Rockstar, 2K, Bethesda (publisher/name hints + known AppIDs)  
@@ -106,7 +69,7 @@ Remove any time. Status shows **SET / NOT SET**.
 
 Made by R3verseNinja
 
-🌐 Website: https://steamclouds.online
+🌐 Website: https://steamclouds.sote
 
 ▶️ YouTube: https://youtube.com/@smart_mods
 
