@@ -11,7 +11,8 @@
 [![Donate](https://img.shields.io/badge/Donate-Saweria%20%7C%20Ko--Fi%20%7C%20PayPal-orange?style=for-the-badge&logo=ko-fi)](https://steamclouds.site/donate.html)
 [![YouTube](https://img.shields.io/badge/YouTube-Subscribe%20%40smart__mods-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@smart_mods)
 
-**NextGen Steam Library Manager** built for gamers — browse 150,000+ Steam titles (including delisted games), generate Lua & manifest configurations directly from live Steam data, apply Game & Manifest Fixes, manage achievements, sync cloud saves, and launch built-in trainers from one sleek desktop app.
+**NextGen Steam Library Manager** built for gamers 
+Browse 150,000+ Steam titles (including delisted games), generate Lua & manifest configurations directly from live Steam data, apply Game & Manifest Fixes, manage achievements, sync cloud saves, and launch built-in trainers from one sleek desktop app.
 
 > ❤️ Made with Love for everyone ❤️
 
